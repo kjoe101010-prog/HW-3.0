@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <a href="index.html">Back to Home</a>
+</head>
+
+<body>
+    <h2>
+        Tacos Reservation
+    </h2>
+
+    <h4>
+        Please fill in the form bellow
+    </h4>
+<form>
+    <label for="fname">First name:</label>
+    <input type="text" id="fname" name="fname" placeholder="first">
+<br>
+    <label for="lname">Last name:</label>
+    <input type="text" id="lname" name="lname" placeholder="last">
+<br>
+    <label for="pass">Password:</label>
+    <input type="password" id="pass" name="pass">
+<br>
+    <label for="date">Date</label>
+    <input type="date" id="date" name="date">
+<br>
+    <label for="title">Title:</label>
+
+    <label>Mr.</label>
+    <input type="radio" name="title" value="Mr.">
+
+    <label>Mrs.</label>
+    <input type="radio" name="title" value="Mrs.">
+
+    <label>PhD.</label>
+    <input type="radio" name="title" value="PhD">
+<br>
+    <label for="payment">Payment:</label>
+    <select id="payment" name="payment">
+            <option>visa</option>
+            <option>mastercard</option>
+            <option>giftcard</option>
+    </select>
+<br>
+    <input type="checkbox" id="1" name="people" value="1">
+    <label for="1">1 Person</label>
+    <br>
+
+    <input type="checkbox" id="2" name="people" value="2">
+    <label for="2">2 People</label>
+    <br>
+
+
+    <label for="tacos">Choose your favorite tacos:</label><br>
+    <select id="tacos" name="tacos" multiple>
+    <option value="asada">Carne Asada</option>
+    <option value="pollo">Pollo (Chicken)</option>
+    <option value="carnitas">Carnitas</option>
+    <option value="alpastor">Al Pastor</option>
+    </select>
+<br>
+    <input type="submit"> 
+</form>

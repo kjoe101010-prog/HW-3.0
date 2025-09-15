@@ -1,0 +1,36 @@
+body {
+    font-family:"Calibri";
+     font-weight:bold;
+    font-style:italic;
+
+}
+h1{
+    font-family:"Courier New";
+}
+h2{
+    font-family:"Courier New";
+}
+
+ul{
+    list-style-type: square;
+}
+
+ol{
+    list-style-type: lower-roman;
+}
+
+tr:nth-child(even) {
+  background-color: lightgray;
+}
+
+tr:hover {
+  background-color: lightblue;
+}
+
+a:link {color:red;}
+
+a:visited {color:green;}
+
+th{
+    font-size: 20pt;
+}
